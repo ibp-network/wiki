@@ -64,8 +64,6 @@ The p2p TCP multiaddresses of the bootnodes from the Infrastructure Builder's Pr
 # Istanbul, Turkey, Asia.
 /dns/boot-node.helikon.io/tcp/7070/p2p/12D3KooWS9ZcvRxyzrSf6p63QfTCWs12nLoNKhGux865crgxVA4H
 
-# High Wycombe, England, Europe.
-/dns/boot.interweb-it.com/tcp/13012/p2p/12D3KooWRjHFApinuqSBjoaDjQHvxwubQSpEVy5hrgC9Smvh92WF
 
 # Lisbon, Portugal, Europe.
 /dns/polkadot-bootnode.turboflakes.io/tcp/30300/p2p/12D3KooWHJBMZgt7ymAdTRtadPcGXpJw79vBGe8z53r9JMkZW7Ha
@@ -109,8 +107,6 @@ The p2p TCP multiaddresses of the bootnodes from the Infrastructure Builder's Pr
 # Istanbul, Turkey, Asia.
 /dns/boot-node.helikon.io/tcp/10220/p2p/12D3KooW9uybhguhDjVJc3U3kgZC3i8rWmAnSpbnJkmuR7C6ZsRW
 
-# High Wycombe, England, Europe.
-/dns/boot.metaspan.io/tcp/16052/p2p/12D3KooWLwiJuvqQUB4kYaSjLenFKH9dWZhGZ4qi7pSb3sUYU651
 
 # Lisbon, Portugal, Europe.
 /dns/statemint-bootnode.turboflakes.io/tcp/30315/p2p/12D3KooWL8CyLww3m3pRySQGGYGNJhWDMqko3j5xi67ckP7hDUvo
@@ -166,8 +162,6 @@ The p2p TCP multiaddresses of the bootnodes from the Infrastructure Builder's Pr
 # Istanbul, Turkey, Asia.
 /dns/boot-node.helikon.io/tcp/7060/p2p/12D3KooWL4KPqfAsPE2aY1g5Zo1CxsDwcdJ7mmAghK7cg6M2fdbD
 
-# High Wycombe, England, Europe.
-/dns/boot-kusama.metaspan.io/tcp/23012/p2p/12D3KooWE1tq9ZL9AAxMiUBBqy1ENmh5pwfWabnoBPMo8gFPXhn6
 
 # Lisbon, Portugal, Europe.
 /dns/kusama-bootnode.turboflakes.io/tcp/30305/p2p/12D3KooWR6cMhCYRhbJdqYZfzWZT6bcck3unpRLk8GBQGmHBgPwu
@@ -223,8 +217,6 @@ The p2p TCP multiaddresses of the bootnodes from the Infrastructure Builder's Pr
 # Istanbul, Turkey, Asia.
 /dns/boot-node.helikon.io/tcp/7080/p2p/12D3KooWRFDPyT8vA8mLzh6dJoyujn4QNjeqi6Ch79eSMz9beKXC
 
-# High Wycombe, England, Europe.
-/dns/boot-westend.metaspan.io/tcp/33012/p2p/12D3KooWNTau7iG4G9cUJSwwt2QJP1W88pUf2SgqsHjRU2RL8pfa
 
 # Lisbon, Portugal, Europe.
 /dns/westend-bootnode.turboflakes.io/tcp/30310/p2p/12D3KooWJvPDCZmReU46ghpCMJCPVUvUCav4WQdKtXQhZgJdH6tZ
